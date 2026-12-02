@@ -4,10 +4,10 @@
 Summary:	Graphical user interface for MP3Gain, AACGain and VorbisGain (GTK2)
 Name:		easymp3gain
 Version:	0.5.0
-Release:	4
+Release:	5
 License:	GPLv2+
 Group:		Sound
-Url:		https://easymp3gain.sourceforge.net
+Url:		https://easymp3gain.sourceforge.net/
 BuildRequires:	make
 BuildRequires:	pkgconfig(gdk-pixbuf-2.0)
 Source0:	%{name}-%{version}.src.tar.gz
